@@ -1,0 +1,156 @@
+{
+    "nav": {
+      "create": "Create",
+      "gallery": "Gallery",
+      "pricing": "Pricing",
+      "getStarted": "Get started for free"
+    },
+  
+    "hero": {
+      "headline": "Give the gift of wonder",
+      "tagline": "Your story, your adventure. Brought to life in a magical e-book",
+      "cta": "Get started for free",
+      "title": "Give the gift of wonder",
+      "subtitle": "Your story, your adventure. Brought to life in a magical e-book."
+    },
+  
+    "navigation": {
+      "login": "Log in",
+      "account": "Account",
+      "logout": "Logout",
+      "signup": "Signup"
+    },
+  
+    "pricing": {
+      "title": "Predictable prices for all needs",
+      "subtitle": "Find a plan that fits you. Upgrade anytime to access more features."
+    },
+  
+    "pricingPage": {
+      "title": "Predictable pricing for every use case",
+      "subtitle": "Find a plan that fits you. Upgrade at any time to enable additional features.",
+      "plans": {
+        "hobby": "Hobby",
+        "premium": "Premium",
+        "singleCredit": "Single credit"
+      },
+      "bullets": {
+        "personalizedBook": "Personalized Book",
+        "personalizedBook1": "1 Personalized book",
+        "personalizedBook8": "8 Personalized books",
+        "personalizedBook20": "20 Personalized books",
+        "upTo10Pages": "Up to 10 pages per AI-generated book",
+        "upTo20Pages": "Up to 20 pages per AI-generated book",
+        "moreTextPerPage": "Option for more text content per page",
+        "premiumCover": "Premium book cover that can be generated specifically to match your book",
+        "booksInYourLanguage": "Books in your language",
+        "monthly": "monthly",
+        "yearly": "yearly"
+      },
+      "cta": "Get started",
+      "loading": "Loading",
+      "tryWithFreeCredit": "Try with 1 free credit",
+      "youAlreadyWithUs": "Congratulations! You are already with me"
+    },
+  
+    "footer": {
+      "product": "Product",
+      "pricing": "Pricing",
+      "company": "Company",
+      "aboutUs": "About us",
+      "privacy": "Privacy",
+      "terms": "Terms and Policy",
+      "followUs": "Follow us",
+      "twitter": "Twitter",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "copyright": "Copyright 2025 © storyu"
+    },
+  
+    "createPage": {
+      "summaryTitle": "Your Story Summary",
+      "storyName": "Story Name",
+      "notSet": "Not set",
+      "hobbies": "Hobbies",
+      "noneSelected": "None selected",
+      "description": "Description",
+      "availableCredits": "Available Credits",
+      "total": "Total",
+      "basic": "Basic",
+      "pro": "Pro",
+      "hobby": "Hobby",
+      "buyCredits": "Buy new credits",
+  
+      "title": "Create Your Story",
+      "guide": "Follow these steps to create a personalized story for your child. Each step will guide you through the process.",
+      "step1of4": "Step 1 of 4",
+      "uploadPhoto": "Upload Photo",
+      "uploadChildPhoto": "Upload Child's Photo",
+      "changeImage": "Change Image",
+      "photoHelp": "Upload a photo to personalize the story. The AI will use this to create illustrations that match the child's appearance.",
+      "back": "Back",
+      "next": "Next",
+      "myAdventureStory": "My adventure story",
+      "theMagicalJourney": "The magical journey",
+      "aDayInTheLifeOfAHero": "A day in the life of a hero",
+      "theAdventureInTheSecretGarden": "The Adventure in the Secret Garden",
+      "pleaseSelectAtLeast5Hobbies": "Please select at least 5 hobbies to proceed.",
+      "youDoNotHaveAnyCreditsNow": "You do not have any credits now, please purchase new credits.",
+      "storySubmittedSuccessFully": "Story submitted successfully! Redirecting...",
+      "failedToGenerateTheStory": "Failed to generate the story. Please try again.",
+      "uploadAPhotoToPersonalizeTheStory": "Upload a photo to personalize the story. The AI ​​will use it to create illustrations that match the child's appearance.",
+      "chooseHobbies": "Choose hobbies",
+      "chooseAtLeast5Hobbies": "Choose at least 5 hobbies that your child enjoys. These hobbies will be incorporated into the story to make it more recognizable and engaging.",
+      "english": "English",
+      "danish": "Danish",
+      "swedish": "Swedish",
+      "optional": "Optional",
+      "giveYourStoryAUniqueName": "Give your story a unique name. If empty, a default name will be assigned.",
+      "additionalInformation": "Additional information",
+      "signBack": "sign back",
+      "addAnySpecificDetailsOrThemes": "Add any specific details or themes you want to include in the story. This will help make the story more personal.",
+      "storyDescription": "Story Description",
+      "step": "step",
+      "of": "of",
+      "storyDetails": "Story Details",
+      "preview": "Preview",
+      "chooseHobbiesDescription": "Choose hobbies that will be included in the story.",
+      "storyDetailsDescription": "Provide additional details to make the story unique.",
+      "previewDescription": "Review your story before it is generated.",
+      "anySpecificDetailsYouLike": "Any specific details you would like to include in the story..."
+    },
+  
+    "galleryPage": {
+      "title": "Gallery of books from storyu"
+    },
+  
+    "storyPage": {
+      "yourStories": "Your Stories",
+      "poweredBy": "Powered by storyu.com",
+      "backToStories": "Back to stories"
+    },
+  
+    "loginPage": {
+      "login": "Login",
+      "enterEmail": "Enter your email",
+      "enterPassword": "Enter your password",
+      "confirmPassword": "Confirm your password",
+      "continueWithGoogle": "Continue with Google",
+      "newTo": "New to storyu?",
+      "alreadyHaveAnAccount": "Already have an account?",
+      "byClicking": "By clicking continue you accept our"
+    },
+  
+    "accountPage": {
+      "title": "Account",
+      "email": "E-mail",
+      "balance": "Balance",
+      "totalCredits": "Total credits",
+      "trialCredits": "Trial credits",
+      "hobbyCredits": "Hobby credits",
+      "proCredits": "Pro credits",
+      "needMore": "Need more credits?",
+      "buyNewCredits": "Buy new credits"
+    }
+  }
+  

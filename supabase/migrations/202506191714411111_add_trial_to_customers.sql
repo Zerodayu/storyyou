@@ -1,0 +1,2 @@
+ALTER TABLE customers
+ADD COLUMN trial BOOLEAN NOT NULL DEFAULT true;

@@ -1,0 +1,153 @@
+{
+    "nav": {
+      "create": "Opret",
+      "gallery": "Galleri",
+      "pricing": "Priser",
+      "getStarted": "Kom i gang gratis"
+    },
+  
+    "hero": {
+      "title": "Giv gaven af forundring",
+      "subtitle": "Din historie, dit eventyr. Bragt til live i en magisk e-bog."
+    },
+  
+    "navigation": {
+      "login": "Log ind",
+      "account": "Konto",
+      "logout": "Log ud",
+      "signup": "Indsend"
+    },
+  
+    "pricing": {
+      "title": "Forudsigelige priser til alle behov",
+      "subtitle": "Find en plan, der passer til dig. Opgrader når som helst for at få adgang til flere funktioner."
+    },
+  
+    "pricingPage": {
+      "title": "Forudsigelige priser til alle behov",
+      "subtitle": "Find en plan, der passer til dig. Opgrader når som helst for at få adgang til flere funktioner.",
+      "plans": {
+        "hobby": "Hobby",
+        "premium": "Premium",
+        "singleCredit": "Single credit"
+      },
+      "bullets": {
+        "personalizedBook": "Personlig bog",
+        "personalizedBook1": "1 Personlig bog",
+        "personalizedBook8": "8 Personlig bog",
+        "personalizedBook20": "20 Personlig bog",
+        "upTo10Pages": "Op til 10 sider pr. AI-genereret bog",
+        "upTo20Pages": "Op til 20 sider pr. AI-genereret bog",
+        "moreTextPerPage": "Mulighed for mere tekstindhold pr. side",
+        "premiumCover": "Premium bogomslag, der kan genereres specielt til at matche din bog",
+        "booksInYourLanguage": "Bøger på dit sprog"
+      },
+      "cta": "Kom i gang",
+      "loading": "Indlæser",
+      "tryWithFreeCredit": "Prøv med 1 gratis kredit",
+      "youAlreadyWithUs": "Congratulations! You are already with me",
+      "monthly": "Månedlig",
+      "yearly": "Årlig"
+    },
+  
+    "footer": {
+      "product": "Produkt",
+      "pricing": "Priser",
+      "company": "Virksomhed",
+      "aboutUs": "Om os",
+      "privacy": "Privatliv",
+      "terms": "Vilkår og politik",
+      "followUs": "Følg os",
+      "twitter": "Twitter",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "copyright": "Copyright 2025 © storyu"
+    },
+  
+    "createPage": {
+      "summaryTitle": "Din historiefortælling",
+      "storyName": "Historienavn",
+      "notSet": "ikke angivet",
+      "hobbies": "Hobbyer",
+      "noneSelected": "Ingen valgt",
+      "description": "Beskrivelse",
+      "availableCredits": "Tilgængelige kreditter",
+      "total": "I alt",
+      "basic": "Basic",
+      "pro": "Pro",
+      "hobby": "Hobby",
+      "buyCredits": "Køb nye kreditter",
+  
+      "title": "Opret din historie",
+      "guide": "Følg disse trin for at oprette en personlig historie til dit barn. Hvert trin guider dig gennem processen.",
+      "step1of4": "Trin 1 af 4",
+      "uploadPhoto": "Upload foto",
+      "uploadChildPhoto": "Upload barnets foto",
+      "changeImage": "Skift billede",
+      "photoHelp": "Upload et foto for at personalisere historien. AI'en vil bruge det til at skabe illustrationer, der matcher barnets udseende.",
+      "back": "Tilbage",
+      "next": "Næste",
+      "myAdventureStory": "Min eventyrhistorie",
+      "theMagicalJourney": "Den magiske rejse",
+      "aDayInTheLifeOfAHero": "En dag i en helts liv",
+      "theAdventureInTheSecretGarden": "Eventyret i den hemmelige have",
+      "pleaseSelectAtLeast5Hobbies": "Vælg venligst mindst 5 hobbyer for at fortsætte.",
+      "youDoNotHaveAnyCreditsNow": "Du har ingen kreditter nu. Køb venligst nye kreditter.",
+      "storySubmittedSuccessFully": "Historien er indsendt! Omdirigerer...",
+      "failedToGenerateTheStory": "Kunne ikke generere historien. Prøv igen.",
+      "uploadAPhotoToPersonalizeTheStory": "Upload et foto for at personliggøre historien. AI’en vil bruge det til at skabe illustrationer, der matcher barnets udseende.",
+      "chooseHobbies": "Vælg hobbyer",
+      "chooseAtLeast5Hobbies": "Vælg mindst 5 hobbyer, som dit barn nyder. Disse hobbyer vil blive indarbejdet i historien for at gøre den mere genkendelig og engagerende.",
+      "english": "Engelsk",
+      "danish": "Dansk",
+      "swedish": "Svensk",
+      "optional": "Valgfrit",
+      "giveYourStoryAUniqueName": "Giv din historie et unikt navn. Hvis tomt, tildeles et standardnavn.",
+      "additionalInformation": "Yderligere oplysninger",
+      "signBack": "tegn tilbage",
+      "addAnySpecificDetailsOrThemes": "Tilføj eventuelle specifikke detaljer eller temaer, du vil inkludere i historien. Dette hjælper med at gøre historien mere personlig.",
+      "storyDescription": "Historiebeskrivelse",
+      "step": "trin",
+      "of": "af",
+      "storyDetails": "Historiedetaljer",
+      "preview": "Forhåndsvisning",
+      "chooseHobbiesDescription": "Vælg hobbyer, der vil blive medtaget i historien.",
+      "storyDetailsDescription": "Giv yderligere detaljer for at gøre historien unik.",
+      "previewDescription": "Gennemgå din historie, før den genereres.",
+      "anySpecificDetailsYouLike": "Eventuelle specifikke detaljer, du gerne vil inkludere i historien..."
+    },
+  
+    "galleryPage": {
+      "title": "Galleri over bøger fra storyu"
+    },
+  
+    "storyPage": {
+      "yourStories": "Dine historier",
+      "poweredBy": "Drevet af storyu.com",
+      "backToStories": "Back to stories"
+    },
+  
+    "loginPage": {
+      "login": "Login",
+      "enterEmail": "Indtast din e-mail",
+      "enterPassword": "Indtast din adgangskode",
+      "confirmPassword": "Bekræft din adgangskode",
+      "continueWithGoogle": "Fortsæt med Google",
+      "newTo": "Ny hos storyu?",
+      "alreadyHaveAnAccount": "Har du allerede en konto?",
+      "byClicking": "Ved at klikke på fortsæt accepterer du vores"
+    },
+  
+    "accountPage": {
+      "title": "Account",
+      "email": "E-mail",
+      "balance": "Saldo",
+      "totalCredits": "Samlede Kreditter",
+      "trialCredits": "Prøve Kreditter",
+      "hobbyCredits": "Hobby Kreditter",
+      "proCredits": "Pro Kreditter",
+      "needMore": "Brug for flere kreditter?",
+      "buyNewCredits": "Køb nye kreditter"
+    }
+  }
+  

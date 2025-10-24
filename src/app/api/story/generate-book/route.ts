@@ -1,0 +1,16 @@
+import { NextRequest, NextResponse } from 'next/server';
+
+import { generateBook } from '@/features/story/controllers/generate-book';
+import { withCORS } from '@/libs/with-cors';
+
+export const POST = withCORS( async (req: NextRequest) => {
+  const { storyId } = await req.json();
+  console.log('Received storyId:', storyId);
+  try {
+    const res = await generateBook(storyId);
+
+    return NextResponse.json({ message: 'Image generation started.' });
+  } catch (error: any) {
+    return NextResponse.json({ error: error.message ?? 'Unknown error' }, { status: 500 });
+  }
+})
